@@ -1,0 +1,116 @@
+ body {
+     background-color: #121215;
+     color: white;
+     font-family: 'Segoe UI', sans-serif;
+ }
+
+ .dashboard {
+     max-width: 1200px;
+     margin: 30px auto;
+     padding: 20px;
+ }
+
+ .profile-box {
+     background-color: #1e1e22;
+     padding: 20px;
+     border-radius: 12px;
+ }
+
+ .welcome-box {
+     background-color: #1e1e22;
+     padding: 15px 20px;
+     border-radius: 12px;
+     font-size: 1.1rem;
+     margin-bottom: 20px;
+ }
+
+ .graph-box,
+ .stat-box,
+ .subscription-box,
+ .trending-box,
+ .calendar-box {
+     background-color: #1e1e22;
+     border-radius: 12px;
+     padding: 20px;
+     margin-bottom: 20px;
+ }
+
+ .graph-placeholder {
+     height: 200px;
+     background: linear-gradient(to right, #333 10%, #444 90%);
+     border-radius: 10px;
+     margin-top: 10px;
+ }
+
+ .stat-pill {
+     background-color: #ff6f00;
+     color: white;
+     padding: 10px 15px;
+     border-radius: 8px;
+     margin-bottom: 10px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     font-size: 0.9rem;
+ }
+
+ .calendar {
+     text-align: center;
+     font-size: 0.9rem;
+ }
+
+ .calendar .day {
+     display: inline-block;
+     width: 30px;
+     margin: 3px;
+ }
+
+ .calendar .highlight {
+     color: #ff6f00;
+ }
+
+ .avatar {
+     width: 60px;
+     height: 60px;
+     border-radius: 50%;
+     object-fit: cover;
+     margin-right: 15px;
+ }
+
+ .pie-chart-placeholder {
+     width: 120px;
+     height: 120px;
+     border-radius: 50%;
+     background: conic-gradient(#ff6f00 60%, #444 25%, #999 15%);
+     margin: 0 auto;
+ }
+
+ .trending-img {
+     width: 100%;
+     height: 150px;
+     object-fit: cover;
+     border-radius: 8px;
+     margin-bottom: 5px;
+ }
+
+ .trending-item {
+     text-align: center;
+     font-size: 0.8rem;
+ }
+
+ .subscription-img {
+     width: 100px;
+ }
+
+ .info-text span {
+     font-weight: bold;
+ }
+
+ .orange-text {
+     color: #ff6f00;
+ }
+
+ .small-label {
+     font-size: 0.9rem;
+     color: #bbb;
+ }
